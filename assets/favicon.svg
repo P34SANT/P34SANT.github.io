@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect width="64" height="64" fill="#0a0a0a"/>
+  <!-- Corner fiducial markers -->
+  <path d="M4 14V4h10 M50 4h10v10 M60 50v10H50 M14 60H4V50" fill="none" stroke="#ff6a00" stroke-width="2"/>
+  <!-- Center P34 glyph -->
+  <!-- P -->
+  <path d="M14 18h10a6 6 0 0 1 0 12h-6v16h-4V18z m4 4v4h6a2 2 0 0 0 0-4h-6z" fill="#ece8e1"/>
+  <!-- 3 -->
+  <path d="M30 18h10v4h-6v6h5a5 5 0 0 1 0 10h-9v-4h5a2 2 0 0 0 0-4h-5v-4h5a2 2 0 0 0 0-4h-5v-4z" fill="#ff6a00"/>
+  <!-- 4 -->
+  <path d="M44 18h4v16h6v4h-6v8h-4v-8h-6v-4l6-16z m0 6.5L40 34h4v-9.5z" fill="#ece8e1"/>
+</svg>
