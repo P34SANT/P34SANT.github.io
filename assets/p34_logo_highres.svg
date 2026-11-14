@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <!-- Background Grid Pattern -->
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#161616" stroke-width="1"/>
+    </pattern>
+    <!-- Glow filter -->
+    <filter id="orange-glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="8" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Deep Background -->
+  <rect width="1024" height="1024" fill="#0a0a0a"/>
+  <rect width="1024" height="1024" fill="url(#grid)" opacity="0.7"/>
+
+  <!-- Outer Chamfered IC Border -->
+  <polygon points="64,32 960,32 992,64 992,960 960,992 64,992 32,960 32,64" 
+           fill="#111111" stroke="#222222" stroke-width="4"/>
+
+  <!-- Corner PCB Fiducial Crosshairs (Orange) -->
+  <!-- Top Left -->
+  <path d="M 56 160 L 56 56 L 160 56" fill="none" stroke="#ff6a00" stroke-width="8" stroke-linecap="square"/>
+  <circle cx="96" cy="96" r="8" fill="#ff6a00"/>
+  <!-- Top Right -->
+  <path d="M 968 160 L 968 56 L 864 56" fill="none" stroke="#ff6a00" stroke-width="8" stroke-linecap="square"/>
+  <circle cx="928" cy="96" r="8" fill="#ff6a00"/>
+  <!-- Bottom Left -->
+  <path d="M 56 864 L 56 968 L 160 968" fill="none" stroke="#ff6a00" stroke-width="8" stroke-linecap="square"/>
+  <circle cx="96" cy="928" r="8" fill="#ff6a00"/>
+  <!-- Bottom Right -->
+  <path d="M 968 864 L 968 968 L 864 968" fill="none" stroke="#ff6a00" stroke-width="8" stroke-linecap="square"/>
+  <circle cx="928" cy="928" r="8" fill="#ff6a00"/>
+
+  <!-- PCB Copper Trace Accents -->
+  <path d="M 32 300 L 120 300 L 160 340 L 160 500" fill="none" stroke="#1f1f1f" stroke-width="3"/>
+  <circle cx="160" cy="500" r="5" fill="#333333"/>
+  
+  <path d="M 992 724 L 904 724 L 864 684 L 864 524" fill="none" stroke="#1f1f1f" stroke-width="3"/>
+  <circle cx="864" cy="524" r="5" fill="#333333"/>
+
+  <!-- Technical Silkscreen Annotations -->
+  <text x="96" y="160" font-family="'Courier New', monospace" font-size="20" fill="#7a7a7a" letter-spacing="4">ARASAKA EMBEDDED // IC-MARK 01</text>
+  <text x="96" y="890" font-family="'Courier New', monospace" font-size="18" fill="#ff6a00" letter-spacing="3">NODE: P34SANT // DIE: STM32-ARM-CORTEX</text>
+  <text x="640" y="890" font-family="'Courier New', monospace" font-size="18" fill="#7a7a7a" letter-spacing="3">REV.2077.11 [SEC: 07]</text>
+
+  <!-- High-Precision Center P34 Monogram -->
+  <g transform="translate(144, 230)">
+    <!-- 'P' (Off-White Steel Plate) -->
+    <path d="M 40 40 
+             H 230 
+             C 320 40, 360 80, 360 170 
+             C 360 260, 320 300, 230 300 
+             H 130 
+             V 524 
+             H 40 
+             Z 
+             M 130 120 
+             V 220 
+             H 220 
+             C 260 220, 275 205, 275 170 
+             C 275 135, 260 120, 220 120 
+             Z" 
+          fill="#ece8e1" filter="drop-shadow(0 4px 12px rgba(0,0,0,0.5))"/>
+
+    <!-- '3' (Center Cyber Orange Core with Glow) -->
+    <path d="M 390 40 
+             H 580 
+             V 120 
+             H 470 
+             V 210 
+             H 540 
+             C 580 210, 600 230, 600 270 
+             V 444 
+             C 600 484, 580 524, 530 524 
+             H 380 
+             V 444 
+             H 510 
+             V 310 
+             H 430 
+             V 230 
+             H 510 
+             V 120 
+             H 390 
+             Z" 
+          fill="#ff6a00" filter="url(#orange-glow)"/>
+
+    <!-- '4' (Off-White Sharp Stencil) -->
+    <path d="M 640 40 
+             H 730 
+             V 280 
+             H 820 
+             V 360 
+             H 730 
+             V 524 
+             H 640 
+             V 360 
+             H 540 
+             V 280 
+             L 640 40 
+             Z 
+             M 640 145 
+             L 575 280 
+             H 640 
+             Z" 
+          fill="#ece8e1" filter="drop-shadow(0 4px 12px rgba(0,0,0,0.5))"/>
+  </g>
+
+  <!-- Fine Calibration Ticks Along Edge -->
+  <line x1="512" y1="36" x2="512" y2="56" stroke="#ff6a00" stroke-width="4"/>
+  <line x1="512" y1="968" x2="512" y2="988" stroke="#ff6a00" stroke-width="4"/>
+  <line x1="36" y1="512" x2="56" y2="512" stroke="#ff6a00" stroke-width="4"/>
+  <line x1="968" y1="512" x2="988" y2="512" stroke="#ff6a00" stroke-width="4"/>
+</svg>
