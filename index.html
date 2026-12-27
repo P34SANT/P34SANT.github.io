@@ -3,16 +3,16 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Reza Bakhshi (P34SANT) // STM32 Embedded Engineer &amp; Hardware</title>
+  <title>Reza Bakhshi (P34SANT) // Embedded Software &amp; Hardware Engineer</title>
   
-  <meta name="description" content="Portfolio of Reza Bakhshi (P34SANT) — STM32 (F1, F4, H5), ESP32, FreeRTOS, IAR EWARM, CLion, Altium Designer, KiCad, and custom embedded hardware.">
+  <meta name="description" content="Portfolio of Reza Bakhshi (P34SANT) — STM32 (F1, F4, H5), RP2040, ESP32, Zynq-7000 Embedded Linux, Bare-Metal C, FreeRTOS, Embedded Rust, Altium Designer &amp; KiCad.">
   <meta name="author" content="Reza Bakhshi">
   <meta name="theme-color" content="#0a0a0a">
   
   <!-- Open Graph -->
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Reza Bakhshi (P34SANT) // STM32 Embedded Engineer &amp; Hardware">
-  <meta property="og:description" content="Portfolio of Reza Bakhshi (P34SANT) — STM32 (F1, F4, H5), ESP32, FreeRTOS, IAR EWARM, CLion, Altium Designer, KiCad, and custom embedded hardware.">
+  <meta property="og:title" content="Reza Bakhshi (P34SANT) // Embedded Software &amp; Hardware Engineer">
+  <meta property="og:description" content="STM32 (F1, F4, H5), RP2040, Zynq-7000 Embedded Linux, FreeRTOS, Embedded Rust, and Custom PCB Design — B.Sc. Computer Engineering.">
   <meta property="og:url" content="https://p34sant.github.io/">
   
   <!-- Favicon -->
@@ -26,21 +26,21 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <!-- Cyberpunk Visual Overlays -->
+  <!-- Industrial HUD Overlays -->
   <div class="scanline-overlay" aria-hidden="true"></div>
   <div class="flicker-layer" aria-hidden="true"></div>
   <div class="arasaka-scan-beam" aria-hidden="true"></div>
   <div class="hazard-strip" aria-hidden="true"></div>
 
-  <!-- Header & Telemetry Bar (Arasaka Theme) -->
+  <!-- Header & Telemetry Bar -->
   <header class="site-header">
     <div class="container">
       <div class="boot-ticker-bar mono" id="boot-banner">
         <div class="boot-terminal-text">
           <span class="status-dot"></span>
-          <span id="boot-terminal-status">ARASAKA INDUSTRIAL // LINK ESTABLISHED • CORE: STM32 (F1/F4/H5)</span>
+          <span id="boot-terminal-status">P34SANT LAB // LINK ESTABLISHED • STM32 (F1/F4/H5) • RP2040 • ZYNQ-7000 • EMBEDDED RUST</span>
         </div>
-        <div class="header-clock" id="utc-clock">ARASAKA.SYS // 0000-00-00 00:00:00 UTC</div>
+        <div class="header-clock" id="utc-clock">SYS.UTC // 0000-00-00 00:00:00 UTC</div>
       </div>
       
       <div class="header-main">
@@ -57,23 +57,26 @@
               Reza Bakhshi
               <span class="hud-badge mono">
                 <svg viewBox="0 0 12 12" aria-hidden="true"><polygon points="6,1 11,10 1,10"/></svg>
-                ARASAKA EMBEDDED
+                EMBEDDED &amp; IOT
               </span>
             </span>
-            <span class="brand-role mono">P34SANT // EMBEDDED SOFTWARE &amp; HARDWARE</span>
+            <span class="brand-role mono">P34SANT // B.SC. COMPUTER ENGINEERING • FIRMWARE &amp; HARDWARE</span>
           </div>
         </a>
 
         <nav class="header-links" aria-label="Quick links">
-          <div class="sandevistan-status-indicator mono" title="Continuous Sandevistan Lite Dilation Active">
+          <div class="sandevistan-status-indicator mono" title="Hardware &amp; Firmware Bench Active">
             <span class="pulse-glow"></span>
-            <span>SANDEVISTAN: DILATED</span>
+            <span>SWD LINK: ACTIVE</span>
           </div>
           <a href="#projects" class="header-btn">
             <span>01 / PROJECTS</span>
           </a>
+          <a href="#credentials" class="header-btn">
+            <span>02 / PROFILE</span>
+          </a>
           <a href="#comms" class="header-btn">
-            <span>02 / COMMS</span>
+            <span>03 / COMMS</span>
           </a>
           <a href="https://github.com/P34SANT" target="_blank" rel="noopener noreferrer" class="header-btn" aria-label="GitHub Profile">
             <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true">
@@ -87,86 +90,88 @@
   </header>
 
   <main id="top">
-    <!-- Hero Section (Arasaka Theme & Cyberdeck) -->
+    <!-- Hero Section -->
     <section class="hero-section" aria-label="Identity and Core Focus">
       <div class="container">
         <div class="hero-grid">
-          <!-- Main Left Cyberdeck Card -->
+          <!-- Main Left Card -->
           <article class="hero-main-card reveal-on-scroll">
             <div class="card-hud-strip mono">
               <span class="card-hud-tag">
                 <span class="status-dot"></span>
-                ARASAKA CYBERWARE // ARM CORTEX-M ARCHITECTURE
+                ARM CORTEX-M • RP2040 • ZYNQ-7000 EMBEDDED LINUX
               </span>
               <span class="arasaka-badge">
                 <svg viewBox="0 0 12 12" aria-hidden="true"><polygon points="6,1 11,10 1,10"/></svg>
-                ARASAKA RELIC 2.0
+                GPA 17.23 / 20
               </span>
             </div>
 
             <div>
               <h1 class="hero-headline sandevistan-trail-text">
-                <span class="highlight-stm32">STM32 Embedded</span> Software &amp; Hardware Engineering.
+                <span class="highlight-stm32">Embedded Software</span>, IoT &amp; Systems Engineering.
               </h1>
               <p class="hero-desc">
-                Embedded software engineer specializing in <strong>STM32 microcontrollers (F1, F4, H5)</strong>, 
-                <strong>ESP32</strong>, bare-metal C, <strong>FreeRTOS</strong>, and custom PCB hardware development in 
-                <strong>Altium Designer</strong> and <strong>KiCad</strong>. Toolchains centered on <strong>IAR EWARM</strong>, 
-                <strong>CLion</strong>, and STM32Cube.
+                Final-year B.Sc. Computer Engineering student (expected July 2027) and embedded systems developer focused on 
+                <strong>STM32 (F1, F4, H5)</strong>, <strong>RP2040</strong>, <strong>ESP32</strong>, bare-metal C, 
+                <strong>FreeRTOS</strong>, <strong>Embedded Rust (<code>no_std</code>)</strong>, and custom PCB design in 
+                <strong>Altium Designer</strong> &amp; <strong>KiCad</strong> — building deterministic firmware, debug tooling, 
+                and reliable cyber-physical IoT prototypes.
               </p>
             </div>
 
-            <!-- Hobby Footnote for Zynq/FPGA -->
+            <!-- Research & Applied R&D Callout -->
             <div class="hobby-callout mono">
-              <span class="text-primary">&gt;&gt; LAB NOTE:</span>
+              <span class="text-primary">&gt;&gt; CURRENT FOCUS:</span>
               <span>
-                <strong>Zynq-7000 &amp; FPGA work</strong> are personal research hobbies and custom hardware acceleration 
-                tools (e.g. high-speed CMSIS-DAP v2 debug pods for flashing and tracing STM32 and ESP32 targets).
+                <strong>Lead Embedded Developer</strong> on a contracted Agri-IoT closed-loop environmental control prototype 
+                (Aug 2026 – Jan 2027) &amp; designing <strong>P-Link</strong>, a multi-voltage (1.8V/3.3V/5V) RP2040 
+                SWD/JTAG/SPI/I2C programming pod in Embedded Rust &amp; Altium Designer.
               </span>
             </div>
 
             <div class="hero-meta-strip mono">
               <div class="meta-item">
-                <span class="meta-label">TARGET MCUs</span>
-                <span class="meta-val">STM32F1 • STM32F4 • STM32H5 • ESP32</span>
+                <span class="meta-label">TARGET PLATFORMS</span>
+                <span class="meta-val">STM32 (F1/F4/H5) • RP2040 • ESP32 • Zynq-7000</span>
               </div>
               <div class="meta-item">
-                <span class="meta-label">IDEs &amp; TOOLCHAINS</span>
-                <span class="meta-val">IAR EWARM • CLion • CubeMX • GCC</span>
+                <span class="meta-label">FIRMWARE &amp; LANGUAGES</span>
+                <span class="meta-val">Bare-Metal C • FreeRTOS • Embedded Rust • Linux • Python</span>
               </div>
               <div class="meta-item">
-                <span class="meta-label">EDA &amp; PCB</span>
-                <span class="meta-val">Altium Designer • KiCad</span>
+                <span class="meta-label">TOOLS &amp; EDA</span>
+                <span class="meta-val">Altium Designer • KiCad • IAR EWARM • CLion • probe-rs</span>
               </div>
             </div>
           </article>
 
-          <!-- Telemetry & Breach Protocol Right Card -->
+          <!-- Telemetry Right Card -->
           <aside class="hero-telemetry-card reveal-on-scroll">
             <div class="telemetry-header mono">
-              <span>ARASAKA CYBERDECK</span>
+              <span>SYSTEM TELEMETRY</span>
               <span class="corp-id">
                 <span class="status-dot"></span>
-                SECTOR: 07 // ONLINE
+                BENCH // ONLINE
               </span>
             </div>
 
-            <!-- Cyberpunk Breach Protocol Matrix -->
+            <!-- Hex Register Matrix -->
             <div class="breach-matrix-panel">
               <div class="breach-label mono">
-                <span>BREACH PROTOCOL // BUFFER</span>
-                <span class="text-primary">RAM: 192KB</span>
+                <span>SWD / MEMORY REGISTER DUMP</span>
+                <span class="text-primary">FLASH: 2MB</span>
               </div>
               <div class="breach-matrix mono" id="breach-matrix">
                 <!-- Injected via JavaScript -->
               </div>
             </div>
 
-            <!-- Segmented Bar 1: Clock Frequency -->
+            <!-- Segmented Bar -->
             <div class="segment-bar-wrap mono">
               <div class="segment-bar-header">
-                <span>STM32F407 CLOCK (HCLK)</span>
-                <span class="text-primary">168 MHz</span>
+                <span>B.SC. SPECIALIZED GPA (ABRU)</span>
+                <span class="text-primary">17.84 / 20</span>
               </div>
               <div class="segment-bar" aria-hidden="true">
                 <span class="bar-chunk filled"></span>
@@ -177,7 +182,7 @@
                 <span class="bar-chunk filled"></span>
                 <span class="bar-chunk filled"></span>
                 <span class="bar-chunk filled"></span>
-                <span class="bar-chunk"></span>
+                <span class="bar-chunk filled"></span>
                 <span class="bar-chunk"></span>
               </div>
             </div>
@@ -185,30 +190,30 @@
             <!-- Technical Telemetry Readout -->
             <div class="telemetry-rows mono">
               <div class="telemetry-row">
-                <span class="telemetry-key">CORE HARDWARE</span>
-                <span class="telemetry-val">STM32 (F103, F407, H503)</span>
+                <span class="telemetry-key">MCU ARCHITECTURES</span>
+                <span class="telemetry-val">Cortex-M0+/M4/M33 • RP2040</span>
               </div>
               <div class="telemetry-row">
-                <span class="telemetry-key">WIRELESS &amp; CELL</span>
-                <span class="telemetry-val">Quectel EC200U • ESP32</span>
+                <span class="telemetry-key">RTOS &amp; RUST</span>
+                <span class="telemetry-val">FreeRTOS • Embedded Rust</span>
               </div>
               <div class="telemetry-row">
-                <span class="telemetry-key">FIRMWARE RTOS</span>
-                <span class="telemetry-val">FreeRTOS Kernel • CMSIS</span>
+                <span class="telemetry-key">DEBUG &amp; BUSES</span>
+                <span class="telemetry-val">SWD • JTAG • SPI • I2C • UART • CAN</span>
               </div>
               <div class="telemetry-row">
-                <span class="telemetry-key">BUS PROTOCOLS</span>
-                <span class="telemetry-val">SWD • UART • SPI • I2C • CAN • DMA</span>
+                <span class="telemetry-key">EMBEDDED LINUX</span>
+                <span class="telemetry-val">Zynq-7000 • Linux 6.6 • PYNQ</span>
               </div>
               <div class="telemetry-row">
-                <span class="telemetry-key">HOBBY PLATFORM</span>
-                <span class="telemetry-val text-muted">Xilinx Zynq-7000 (XC7Z010)</span>
+                <span class="telemetry-key">RESEARCH FOCUS</span>
+                <span class="telemetry-val">Embedded SW • IoT • Edge AI</span>
               </div>
             </div>
 
             <!-- Oscilloscope SysTick Live Pulse -->
             <div class="oscilloscope-box mono">
-              <span>SysTick 1kHz / SWCLK:</span>
+              <span>SWCLK / SysTick:</span>
               <canvas id="wave-canvas" class="wave-canvas" width="90" height="18"></canvas>
               <span class="cursor-blink" aria-hidden="true"></span>
             </div>
@@ -223,18 +228,53 @@
         <div class="section-header-wrap">
           <div>
             <div class="section-label mono">01 / SELECTED WORK</div>
-            <h2 class="section-title">Engineered Systems &amp; Firmware</h2>
+            <h2 class="section-title">Engineered Systems, Firmware &amp; Hardware</h2>
           </div>
           <div class="section-context mono">
-            <span>STM32 Core &bull; Foundations &bull; Hardware Pods</span>
+            <span>Embedded Rust &bull; STM32 / RP2040 &bull; Embedded Linux &bull; Custom PCBs</span>
           </div>
         </div>
 
         <div class="projects-grid">
-          <!-- Project 01: stm32_h503_pill (Core STM32 PCB) -->
+          <!-- Project 01: P-Link (Flagship Multi-Voltage Programmer) -->
           <article class="project-card is-stm32-core sandevistan-trail-card reveal-on-scroll" tabindex="0">
             <div class="card-top mono">
               <span class="card-index">01</span>
+              <span class="card-category">FLAGSHIP // RP2040 + EMBEDDED RUST + PCB</span>
+              <a href="https://github.com/P34SANT/P-Link" target="_blank" rel="noopener noreferrer" aria-label="View P-Link on GitHub">
+                <svg class="card-link-icon" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17L17 7M17 7H7M17 7V17"/>
+                </svg>
+              </a>
+            </div>
+
+            <div class="card-middle">
+              <h3 class="project-name" data-name="P-Link">
+                <a href="https://github.com/P34SANT/P-Link" target="_blank" rel="noopener noreferrer" style="color:inherit; text-decoration:none;">
+                  P-Link (Rev 1 — In Progress)
+                </a>
+              </h3>
+              <p class="project-summary">
+                Multi-voltage (1.8V / 3.3V / 5V / Hi-Z VREF) RP2040 programming &amp; debug pod with CMSIS-DAP v2 Rust firmware, OLED + MicroSD offline flashing, and 2-layer Altium PCB for MCUs, FPGAs, and SPI/I2C EEPROMs.
+              </p>
+            </div>
+
+            <div class="card-bottom mono">
+              <div class="card-tags">
+                <span class="tag-badge">RP2040</span>
+                <span class="tag-badge">Embedded Rust</span>
+                <span class="tag-badge">SWD / JTAG</span>
+                <span class="tag-badge">SPI / I2C</span>
+                <span class="tag-badge">Altium PCB</span>
+              </div>
+              <span class="card-action-text">REPO &rarr;</span>
+            </div>
+          </article>
+
+          <!-- Project 02: stm32_h503_pill -->
+          <article class="project-card is-stm32-core sandevistan-trail-card reveal-on-scroll" tabindex="0">
+            <div class="card-top mono">
+              <span class="card-index">02</span>
               <span class="card-category">HARDWARE // ALTIUM &amp; KICAD</span>
               <a href="https://github.com/P34SANT/stm32_h503_pill" target="_blank" rel="noopener noreferrer" aria-label="View stm32_h503_pill on GitHub">
                 <svg class="card-link-icon" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -250,16 +290,13 @@
                 </a>
               </h3>
               <p class="project-summary">
-                Designed a BluePill-form-factor development board for STM32H503 microcontrollers in Altium Designer.
+                Custom compact BluePill-form-factor development board for ARM Cortex-M33 STM32H503 microcontrollers designed in Altium Designer.
               </p>
             </div>
 
             <div class="card-bottom mono">
               <div class="card-tags">
-                <span class="tag-badge">
-                  <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 9h18M9 21V9" stroke="currentColor" stroke-width="2"/></svg>
-                  STM32H503
-                </span>
+                <span class="tag-badge">STM32H503</span>
                 <span class="tag-badge">Cortex-M33</span>
                 <span class="tag-badge">Altium Designer</span>
                 <span class="tag-badge">KiCad</span>
@@ -268,11 +305,11 @@
             </div>
           </article>
 
-          <!-- Project 02: STM32_NIRA_ADV (Core STM32 Cellular Telemetry) -->
+          <!-- Project 03: STM32_NIRA_ADV -->
           <article class="project-card is-stm32-core sandevistan-trail-card reveal-on-scroll" tabindex="0">
             <div class="card-top mono">
-              <span class="card-index">02</span>
-              <span class="card-category">TELEMETRY // IAR EWARM</span>
+              <span class="card-index">03</span>
+              <span class="card-category">CELLULAR IOT // IAR EWARM</span>
               <a href="https://github.com/P34SANT/STM32_NIRA_ADV" target="_blank" rel="noopener noreferrer" aria-label="View STM32_NIRA_ADV on GitHub">
                 <svg class="card-link-icon" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                   <path d="M7 17L17 7M17 7H7M17 7V17"/>
@@ -287,214 +324,26 @@
                 </a>
               </h3>
               <p class="project-summary">
-                Engineered an STM32F407 telemetry controller with Quectel cellular modem, GPS tracking, and EEPROM logging.
+                STM32F407 cellular telemetry &amp; tracking controller integrating Quectel EC200U LTE modem, GPS parsing, and persistent EEPROM logging (Advanced STM32 capstone).
               </p>
             </div>
 
             <div class="card-bottom mono">
               <div class="card-tags">
-                <span class="tag-badge">
-                  <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3" fill="currentColor"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14M4.93 4.93a10 10 0 0 0 0 14.14" fill="none" stroke="currentColor" stroke-width="2"/></svg>
-                  STM32F407
-                </span>
+                <span class="tag-badge">STM32F407</span>
                 <span class="tag-badge">Quectel EC200U</span>
                 <span class="tag-badge">IAR EWARM</span>
-                <span class="tag-badge">GPS</span>
+                <span class="tag-badge">GPS / EEPROM</span>
               </div>
               <span class="card-action-text">REPO &rarr;</span>
             </div>
           </article>
 
-          <!-- Project 03: GymGate-ZK-STM32-Bridge (Core STM32 & Networking) -->
-          <article class="project-card is-stm32-core sandevistan-trail-card reveal-on-scroll" tabindex="0">
-            <div class="card-top mono">
-              <span class="card-index">03</span>
-              <span class="card-category">NET // HARDWARE BRIDGE</span>
-              <a href="https://github.com/P34SANT/GymGate-ZK-STM32-Bridge" target="_blank" rel="noopener noreferrer" aria-label="View GymGate-ZK-STM32-Bridge on GitHub">
-                <svg class="card-link-icon" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="M7 17L17 7M17 7H7M17 7V17"/>
-                </svg>
-              </a>
-            </div>
-
-            <div class="card-middle">
-              <h3 class="project-name" data-name="GymGate-ZK-STM32-Bridge">
-                <a href="https://github.com/P34SANT/GymGate-ZK-STM32-Bridge" target="_blank" rel="noopener noreferrer" style="color:inherit; text-decoration:none;">
-                  GymGate-ZK-STM32-Bridge
-                </a>
-              </h3>
-              <p class="project-summary">
-                Bridged ZKTeco biometric terminals to an STM32 turnstile controller using Go packet sniffing.
-              </p>
-            </div>
-
-            <div class="card-bottom mono">
-              <div class="card-tags">
-                <span class="tag-badge">
-                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2"/></svg>
-                  STM32
-                </span>
-                <span class="tag-badge">Go</span>
-                <span class="tag-badge">PCAP</span>
-                <span class="tag-badge">UART 115200</span>
-              </div>
-              <span class="card-action-text">REPO &rarr;</span>
-            </div>
-          </article>
-
-          <!-- Project 04: STM32_temperature_control (Core STM32 & FreeRTOS) -->
+          <!-- Project 04: t9plus-devboard -->
           <article class="project-card is-stm32-core sandevistan-trail-card reveal-on-scroll" tabindex="0">
             <div class="card-top mono">
               <span class="card-index">04</span>
-              <span class="card-category">CONTROL // CLION &amp; FREERTOS</span>
-              <a href="https://github.com/P34SANT/STM32_temperature_control" target="_blank" rel="noopener noreferrer" aria-label="View STM32_temperature_control on GitHub">
-                <svg class="card-link-icon" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="M7 17L17 7M17 7H7M17 7V17"/>
-                </svg>
-              </a>
-            </div>
-
-            <div class="card-middle">
-              <h3 class="project-name" data-name="STM32_temperature_control">
-                <a href="https://github.com/P34SANT/STM32_temperature_control" target="_blank" rel="noopener noreferrer" style="color:inherit; text-decoration:none;">
-                  STM32_temperature_control
-                </a>
-              </h3>
-              <p class="project-summary">
-                Implemented closed-loop heating and cooling control on STM32F407 using FreeRTOS, NTC, and PWM.
-              </p>
-            </div>
-
-            <div class="card-bottom mono">
-              <div class="card-tags">
-                <span class="tag-badge">
-                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6" fill="none" stroke="currentColor" stroke-width="2"/></svg>
-                  STM32F407
-                </span>
-                <span class="tag-badge">CLion</span>
-                <span class="tag-badge">FreeRTOS</span>
-                <span class="tag-badge">NTC ADC</span>
-              </div>
-              <span class="card-action-text">REPO &rarr;</span>
-            </div>
-          </article>
-
-          <!-- Project 05: STM32-Bare-Metal (Foundational STM32) -->
-          <article class="project-card is-stm32-foundation sandevistan-trail-card reveal-on-scroll" tabindex="0">
-            <div class="card-top mono">
-              <span class="card-index">05</span>
-              <span class="card-category">FIRMWARE // BARE METAL C</span>
-              <a href="https://github.com/P34SANT/STM32-Bare-Metal" target="_blank" rel="noopener noreferrer" aria-label="View STM32-Bare-Metal on GitHub">
-                <svg class="card-link-icon" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="M7 17L17 7M17 7H7M17 7V17"/>
-                </svg>
-              </a>
-            </div>
-
-            <div class="card-middle">
-              <h3 class="project-name" data-name="STM32-Bare-Metal">
-                <a href="https://github.com/P34SANT/STM32-Bare-Metal" target="_blank" rel="noopener noreferrer" style="color:inherit; text-decoration:none;">
-                  STM32-Bare-Metal
-                </a>
-              </h3>
-              <p class="project-summary">
-                Implemented bare-metal peripheral drivers for GPIO, timers, DMA, ADC, and UART on STM32F4.
-              </p>
-            </div>
-
-            <div class="card-bottom mono">
-              <div class="card-tags">
-                <span class="tag-badge">
-                  <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="9" cy="9" r="1.5"/><circle cx="15" cy="9" r="1.5"/><circle cx="9" cy="15" r="1.5"/><circle cx="15" cy="15" r="1.5"/></svg>
-                  STM32F4
-                </span>
-                <span class="tag-badge">Direct Registers</span>
-                <span class="tag-badge">DMA</span>
-                <span class="tag-badge">Bare-Metal</span>
-              </div>
-              <span class="card-action-text">REPO &rarr;</span>
-            </div>
-          </article>
-
-          <!-- Project 06: STM32_FREERTOS (Foundational STM32 RTOS) -->
-          <article class="project-card is-stm32-foundation sandevistan-trail-card reveal-on-scroll" tabindex="0">
-            <div class="card-top mono">
-              <span class="card-index">06</span>
-              <span class="card-category">RTOS // TASK PIPELINES</span>
-              <a href="https://github.com/P34SANT/STM32_FREERTOS" target="_blank" rel="noopener noreferrer" aria-label="View STM32_FREERTOS on GitHub">
-                <svg class="card-link-icon" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="M7 17L17 7M17 7H7M17 7V17"/>
-                </svg>
-              </a>
-            </div>
-
-            <div class="card-middle">
-              <h3 class="project-name" data-name="STM32_FREERTOS">
-                <a href="https://github.com/P34SANT/STM32_FREERTOS" target="_blank" rel="noopener noreferrer" style="color:inherit; text-decoration:none;">
-                  STM32_FREERTOS
-                </a>
-              </h3>
-              <p class="project-summary">
-                Built real-time embedded task pipelines using FreeRTOS queues, semaphores, and event groups on STM32.
-              </p>
-            </div>
-
-            <div class="card-bottom mono">
-              <div class="card-tags">
-                <span class="tag-badge">
-                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6" fill="none" stroke="currentColor" stroke-width="2"/></svg>
-                  FreeRTOS
-                </span>
-                <span class="tag-badge">STM32F4</span>
-                <span class="tag-badge">Queues &amp; Mutex</span>
-                <span class="tag-badge">Timers</span>
-              </div>
-              <span class="card-action-text">REPO &rarr;</span>
-            </div>
-          </article>
-
-          <!-- Project 07: t9plus_debugger (Hardware Debug Pod for STM32 & ESP32) -->
-          <article class="project-card is-hobby-platform sandevistan-trail-card reveal-on-scroll" tabindex="0">
-            <div class="card-top mono">
-              <span class="card-index">07</span>
-              <span class="card-category">DEBUG POD // STM32 &amp; ESP32 TOOL</span>
-              <a href="https://github.com/P34SANT/t9plus_debugger" target="_blank" rel="noopener noreferrer" aria-label="View t9plus_debugger on GitHub">
-                <svg class="card-link-icon" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="M7 17L17 7M17 7H7M17 7V17"/>
-                </svg>
-              </a>
-            </div>
-
-            <div class="card-middle">
-              <h3 class="project-name" data-name="t9plus_debugger">
-                <a href="https://github.com/P34SANT/t9plus_debugger" target="_blank" rel="noopener noreferrer" style="color:inherit; text-decoration:none;">
-                  t9plus_debugger
-                </a>
-              </h3>
-              <p class="project-summary">
-                Built a CMSIS-DAP v2 probe with FPGA-accelerated SWD and USB/IP on Zynq-7000 hardware.
-              </p>
-            </div>
-
-            <div class="card-bottom mono">
-              <div class="card-tags">
-                <span class="tag-badge">
-                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" fill="none" stroke="currentColor" stroke-width="2"/></svg>
-                  SWD Pod
-                </span>
-                <span class="tag-badge">STM32 (All)</span>
-                <span class="tag-badge">ESP32 UART</span>
-                <span class="tag-badge">CMSIS-DAP v2</span>
-              </div>
-              <span class="card-action-text">REPO &rarr;</span>
-            </div>
-          </article>
-
-          <!-- Project 08: t9plus-devboard (Zynq Hobby Devboard) -->
-          <article class="project-card is-hobby-platform sandevistan-trail-card reveal-on-scroll" tabindex="0">
-            <div class="card-top mono">
-              <span class="card-index">08</span>
-              <span class="card-category">FPGA // RESEARCH &amp; LAB HOBBY</span>
+              <span class="card-category">EMBEDDED LINUX // ZYNQ-7000</span>
               <a href="https://github.com/P34SANT/t9plus-devboard" target="_blank" rel="noopener noreferrer" aria-label="View t9plus-devboard on GitHub">
                 <svg class="card-link-icon" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                   <path d="M7 17L17 7M17 7H7M17 7V17"/>
@@ -509,19 +358,220 @@
                 </a>
               </h3>
               <p class="project-summary">
-                Ported Linux and PYNQ to surplus Zynq-7000 Antminer boards using a zero-touch trampoline initramfs.
+                Repurposed surplus Antminer T9+/S9 control boards into turnkey Xilinx Zynq-7000 (XC7Z010) Embedded Linux 6.6 / PYNQ 3.0.1 devboards with zero-touch SD boot.
               </p>
             </div>
 
             <div class="card-bottom mono">
               <div class="card-tags">
-                <span class="tag-badge">
-                  <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="9" cy="9" r="1.5"/><circle cx="15" cy="9" r="1.5"/><circle cx="9" cy="15" r="1.5"/><circle cx="15" cy="15" r="1.5"/></svg>
-                  XC7Z010
-                </span>
+                <span class="tag-badge">XC7Z010</span>
                 <span class="tag-badge">Linux 6.6</span>
                 <span class="tag-badge">PYNQ 3.0.1</span>
-                <span class="tag-badge">Vivado</span>
+                <span class="tag-badge">Python</span>
+              </div>
+              <span class="card-action-text">REPO &rarr;</span>
+            </div>
+          </article>
+
+          <!-- Project 05: t9plus_debugger -->
+          <article class="project-card is-stm32-foundation sandevistan-trail-card reveal-on-scroll" tabindex="0">
+            <div class="card-top mono">
+              <span class="card-index">05</span>
+              <span class="card-category">DEBUG PROBE // RUST + FPGA</span>
+              <a href="https://github.com/P34SANT/t9plus_debugger" target="_blank" rel="noopener noreferrer" aria-label="View t9plus_debugger on GitHub">
+                <svg class="card-link-icon" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17L17 7M17 7H7M17 7V17"/>
+                </svg>
+              </a>
+            </div>
+
+            <div class="card-middle">
+              <h3 class="project-name" data-name="t9plus_debugger">
+                <a href="https://github.com/P34SANT/t9plus_debugger" target="_blank" rel="noopener noreferrer" style="color:inherit; text-decoration:none;">
+                  t9plus_debugger
+                </a>
+              </h3>
+              <p class="project-summary">
+                Rust CMSIS-DAP v2 Serial Wire Debugger (SWD) and USB-to-UART bridge running over FPGA-accelerated Zynq-7000 hardware with USB/IP support.
+              </p>
+            </div>
+
+            <div class="card-bottom mono">
+              <div class="card-tags">
+                <span class="tag-badge">Rust</span>
+                <span class="tag-badge">CMSIS-DAP v2</span>
+                <span class="tag-badge">SWD / UART</span>
+                <span class="tag-badge">USB/IP</span>
+              </div>
+              <span class="card-action-text">REPO &rarr;</span>
+            </div>
+          </article>
+
+          <!-- Project 06: GymGate-ZK-STM32-Bridge -->
+          <article class="project-card is-stm32-foundation sandevistan-trail-card reveal-on-scroll" tabindex="0">
+            <div class="card-top mono">
+              <span class="card-index">06</span>
+              <span class="card-category">NETWORKED HARDWARE BRIDGE</span>
+              <a href="https://github.com/P34SANT/GymGate-ZK-STM32-Bridge" target="_blank" rel="noopener noreferrer" aria-label="View GymGate-ZK-STM32-Bridge on GitHub">
+                <svg class="card-link-icon" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17L17 7M17 7H7M17 7V17"/>
+                </svg>
+              </a>
+            </div>
+
+            <div class="card-middle">
+              <h3 class="project-name" data-name="GymGate-ZK-STM32-Bridge">
+                <a href="https://github.com/P34SANT/GymGate-ZK-STM32-Bridge" target="_blank" rel="noopener noreferrer" style="color:inherit; text-decoration:none;">
+                  GymGate-ZK-STM32-Bridge
+                </a>
+              </h3>
+              <p class="project-summary">
+                Real-time network packet-sniffing bridge linking ZKTeco biometric terminals to an STM32 physical access-control actuator over UART.
+              </p>
+            </div>
+
+            <div class="card-bottom mono">
+              <div class="card-tags">
+                <span class="tag-badge">STM32</span>
+                <span class="tag-badge">C / Go</span>
+                <span class="tag-badge">PCAP</span>
+                <span class="tag-badge">UART 115200</span>
+              </div>
+              <span class="card-action-text">REPO &rarr;</span>
+            </div>
+          </article>
+
+          <!-- Project 07: Qati (Rust Multi-WAN Engine) -->
+          <article class="project-card is-stm32-foundation sandevistan-trail-card reveal-on-scroll" tabindex="0">
+            <div class="card-top mono">
+              <span class="card-index">07</span>
+              <span class="card-category">SYSTEMS NETWORKING // RUST</span>
+              <a href="https://github.com/P34SANT/Qati" target="_blank" rel="noopener noreferrer" aria-label="View Qati on GitHub">
+                <svg class="card-link-icon" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17L17 7M17 7H7M17 7V17"/>
+                </svg>
+              </a>
+            </div>
+
+            <div class="card-middle">
+              <h3 class="project-name" data-name="Qati">
+                <a href="https://github.com/P34SANT/Qati" target="_blank" rel="noopener noreferrer" style="color:inherit; text-decoration:none;">
+                  Qati
+                </a>
+              </h3>
+              <p class="project-summary">
+                Embeddable Rust multi-WAN link aggregation engine combining multiple network interfaces (USB tethering, Wi-Fi, Ethernet) for high-throughput transfers.
+              </p>
+            </div>
+
+            <div class="card-bottom mono">
+              <div class="card-tags">
+                <span class="tag-badge">Rust</span>
+                <span class="tag-badge">Multi-WAN</span>
+                <span class="tag-badge">Networking</span>
+                <span class="tag-badge">Systems</span>
+              </div>
+              <span class="card-action-text">REPO &rarr;</span>
+            </div>
+          </article>
+
+          <!-- Project 08: Scope6022 / OpenHantek6022 -->
+          <article class="project-card is-stm32-foundation sandevistan-trail-card reveal-on-scroll" tabindex="0">
+            <div class="card-top mono">
+              <span class="card-index">08</span>
+              <span class="card-category">INSTRUMENTATION // RUST DSP</span>
+              <a href="https://github.com/P34SANT/OpenHantek6022" target="_blank" rel="noopener noreferrer" aria-label="View OpenHantek6022 on GitHub">
+                <svg class="card-link-icon" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17L17 7M17 7H7M17 7V17"/>
+                </svg>
+              </a>
+            </div>
+
+            <div class="card-middle">
+              <h3 class="project-name" data-name="Scope6022">
+                <a href="https://github.com/P34SANT/OpenHantek6022" target="_blank" rel="noopener noreferrer" style="color:inherit; text-decoration:none;">
+                  Scope6022 (OpenHantek6022)
+                </a>
+              </h3>
+              <p class="project-summary">
+                Windows-native Rust oscilloscope and power-line spectrum analyzer for Hantek DSO-6022BE using wgpu, WinUSB, Welch FFT, and ETS auto-sync.
+              </p>
+            </div>
+
+            <div class="card-bottom mono">
+              <div class="card-tags">
+                <span class="tag-badge">Rust</span>
+                <span class="tag-badge">WinUSB</span>
+                <span class="tag-badge">Welch FFT</span>
+                <span class="tag-badge">wgpu</span>
+              </div>
+              <span class="card-action-text">REPO &rarr;</span>
+            </div>
+          </article>
+
+          <!-- Project 09: STM32-Bare-Metal -->
+          <article class="project-card is-hobby-platform sandevistan-trail-card reveal-on-scroll" tabindex="0">
+            <div class="card-top mono">
+              <span class="card-index">09</span>
+              <span class="card-category">FIRMWARE // BARE-METAL C</span>
+              <a href="https://github.com/P34SANT/STM32-Bare-Metal" target="_blank" rel="noopener noreferrer" aria-label="View STM32-Bare-Metal on GitHub">
+                <svg class="card-link-icon" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17L17 7M17 7H7M17 7V17"/>
+                </svg>
+              </a>
+            </div>
+
+            <div class="card-middle">
+              <h3 class="project-name" data-name="STM32-Bare-Metal">
+                <a href="https://github.com/P34SANT/STM32-Bare-Metal" target="_blank" rel="noopener noreferrer" style="color:inherit; text-decoration:none;">
+                  STM32-Bare-Metal
+                </a>
+              </h3>
+              <p class="project-summary">
+                Register-level C peripheral drivers for GPIO, timers, DMA, ADC, and UART on STM32F4 microcontrollers without HAL abstraction overhead.
+              </p>
+            </div>
+
+            <div class="card-bottom mono">
+              <div class="card-tags">
+                <span class="tag-badge">STM32F4</span>
+                <span class="tag-badge">Direct Registers</span>
+                <span class="tag-badge">DMA / ADC</span>
+                <span class="tag-badge">Bare-Metal C</span>
+              </div>
+              <span class="card-action-text">REPO &rarr;</span>
+            </div>
+          </article>
+
+          <!-- Project 10: STM32_FREERTOS & Closed-Loop Control -->
+          <article class="project-card is-hobby-platform sandevistan-trail-card reveal-on-scroll" tabindex="0">
+            <div class="card-top mono">
+              <span class="card-index">10</span>
+              <span class="card-category">RTOS // CONTROL SYSTEMS</span>
+              <a href="https://github.com/P34SANT/STM32_FREERTOS" target="_blank" rel="noopener noreferrer" aria-label="View STM32_FREERTOS on GitHub">
+                <svg class="card-link-icon" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17L17 7M17 7H7M17 7V17"/>
+                </svg>
+              </a>
+            </div>
+
+            <div class="card-middle">
+              <h3 class="project-name" data-name="STM32_FREERTOS">
+                <a href="https://github.com/P34SANT/STM32_FREERTOS" target="_blank" rel="noopener noreferrer" style="color:inherit; text-decoration:none;">
+                  STM32_FREERTOS &amp; Temp Control
+                </a>
+              </h3>
+              <p class="project-summary">
+                Real-time multitasking firmware using FreeRTOS queues, semaphores, event groups, and NTC/PWM closed-loop thermal control on STM32F407.
+              </p>
+            </div>
+
+            <div class="card-bottom mono">
+              <div class="card-tags">
+                <span class="tag-badge">FreeRTOS</span>
+                <span class="tag-badge">STM32F407</span>
+                <span class="tag-badge">Closed-Loop PWM</span>
+                <span class="tag-badge">CLion</span>
               </div>
               <span class="card-action-text">REPO &rarr;</span>
             </div>
@@ -530,12 +580,114 @@
       </div>
     </section>
 
-    <!-- Communications & Links Section (Phone Number Removed) -->
+    <!-- Academic, R&D & Teaching Credentials Section -->
+    <section class="projects-section" id="credentials" aria-label="Academic and R&amp;D Profile">
+      <div class="container">
+        <div class="section-header-wrap">
+          <div>
+            <div class="section-label mono">02 / ACADEMIC &amp; R&amp;D PROFILE</div>
+            <h2 class="section-title">Experience, Education &amp; Certifications</h2>
+          </div>
+          <div class="section-context mono">
+            <span>B.Sc. Computer Eng. &bull; R&amp;D Prototype &bull; 3-Term TA &bull; 64h STM32</span>
+          </div>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Card 1: R&D Experience -->
+          <article class="project-card is-stm32-core reveal-on-scroll">
+            <div class="card-top mono">
+              <span class="card-index">R&amp;D</span>
+              <span class="card-category">AUG 2026 – JAN 2027 // TEHRAN</span>
+            </div>
+            <div class="card-middle">
+              <h3 class="project-name" data-name="Agri-IoT Prototype">Lead Embedded Systems Developer</h3>
+              <p class="project-summary">
+                Contracted R&amp;D incubator prototype at <strong>Dr. Ardeshir Hosseinpour Research Complex</strong>: designed an environmental parameter control system for agricultural poultry transport cabins (multi-sensor acquisition, closed-loop firmware control, fault handling).
+              </p>
+            </div>
+            <div class="card-bottom mono">
+              <div class="card-tags">
+                <span class="tag-badge">Agri-IoT</span>
+                <span class="tag-badge">Closed-Loop Firmware</span>
+                <span class="tag-badge">Sensor Integration</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 2: Education -->
+          <article class="project-card is-stm32-core reveal-on-scroll">
+            <div class="card-top mono">
+              <span class="card-index">EDU</span>
+              <span class="card-category">SEPT 2023 – JULY 2027 (EXPECTED)</span>
+            </div>
+            <div class="card-middle">
+              <h3 class="project-name" data-name="B.Sc. Computer Eng.">Ayatollah Boroujerdi University</h3>
+              <p class="project-summary">
+                <strong>B.Sc. in Computer Engineering</strong> — Cumulative GPA <strong>17.23 / 20.00</strong> (Specialized: <strong>17.84</strong>; Major Avg: 15.17). Scored <strong>20/20</strong> in Operating Systems, Computer Architecture, Logic Circuits, Digital Systems Design, Computer Networks, and Internet Engineering; <strong>19.5/20</strong> in Technical English &amp; OS Lab.
+              </p>
+            </div>
+            <div class="card-bottom mono">
+              <div class="card-tags">
+                <span class="tag-badge">OS: 20/20</span>
+                <span class="tag-badge">Arch: 20/20</span>
+                <span class="tag-badge">Networks: 20/20</span>
+                <span class="tag-badge">Tech Eng: 19.5/20</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 3: Teaching & Leadership -->
+          <article class="project-card is-stm32-foundation reveal-on-scroll">
+            <div class="card-top mono">
+              <span class="card-index">TA</span>
+              <span class="card-category">2024 – 2027 // ACADEMIC SERVICE</span>
+            </div>
+            <div class="card-middle">
+              <h3 class="project-name" data-name="Teaching &amp; Leadership">Teaching Assistant &amp; Scientific Assoc.</h3>
+              <p class="project-summary">
+                <strong>3-Semester Undergraduate TA</strong> in Computer Engineering: <em>Fundamentals of Computer &amp; Programming</em> (Fall 2024), <em>Advanced Programming</em> (Spring 2025), and <em>Data Structures</em> (Fall 2025). Active Member of the <strong>CE Student Scientific Association</strong> (2025–2027).
+              </p>
+            </div>
+            <div class="card-bottom mono">
+              <div class="card-tags">
+                <span class="tag-badge">3 Semesters TA</span>
+                <span class="tag-badge">C / C++ &amp; DSA</span>
+                <span class="tag-badge">Scientific Assoc.</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 4: Certifications -->
+          <article class="project-card is-stm32-foundation reveal-on-scroll">
+            <div class="card-top mono">
+              <span class="card-index">CERT</span>
+              <span class="card-category">64 HOURS // NIRA SYSTEM (TVTO)</span>
+            </div>
+            <div class="card-middle">
+              <h3 class="project-name" data-name="ARM-STM32 Certified">ARM-STM32 Certifications (64 Hrs)</h3>
+              <p class="project-summary">
+                <strong>ARM-STM32 Embedded Systems</strong> (32 Hrs, <strong>Grade A</strong>, May 2026, ID: <code>536050212</code>) &amp; <strong>Advanced ARM-STM32 Microcontroller</strong> (32 Hrs, Jul–Sept 2026, Iran TVTO-Licensed Nira Institute, ID: <code>53905051</code>).
+              </p>
+            </div>
+            <div class="card-bottom mono">
+              <div class="card-tags">
+                <span class="tag-badge">ARM-STM32 (Grade A)</span>
+                <span class="tag-badge">Advanced STM32</span>
+                <span class="tag-badge">TVTO Licensed</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Communications & Links Section -->
     <section class="comms-section" id="comms" aria-label="Communications and Profiles">
       <div class="container">
         <div class="section-header-wrap">
           <div>
-            <div class="section-label mono">02 / COMMS &amp; LINKS</div>
+            <div class="section-label mono">03 / COMMS &amp; LINKS</div>
             <h2 class="section-title">Direct Contact Endpoints</h2>
           </div>
           <div class="section-context mono">
@@ -618,14 +770,14 @@
     </section>
   </main>
 
-  <!-- Minimalist Arasaka Cyberdeck Footer -->
+  <!-- Minimalist Footer -->
   <footer class="site-footer">
     <div class="container">
       <div class="footer-grid mono">
         <div class="footer-left">
           <span class="footer-sig">P34SANT</span>
           <span>// REZA BAKHSHI</span>
-          <span class="text-muted">ARASAKA EMBEDDED &bull; REV 2026.11</span>
+          <span class="text-muted">EMBEDDED SYSTEMS &amp; IOT &bull; REV 2026.12</span>
         </div>
         <div class="footer-right">
           <span>HOST: GITHUB PAGES</span>

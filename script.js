@@ -16,7 +16,7 @@
     function update() {
       const now = new Date();
       const utcString = now.toISOString().replace('T', ' ').substring(0, 19) + ' UTC';
-      clockEl.textContent = 'ARASAKA.SYS // ' + utcString;
+      clockEl.textContent = 'SYS.UTC // ' + utcString;
     }
 
     update();
@@ -29,8 +29,8 @@
     const bootBanner = document.getElementById('boot-banner');
     if (!bootTextEl) return;
 
-    const fullMessage = 'ARASAKA INDUSTRIAL // LINK ESTABLISHED • CORE: STM32 (F1/F4/H5) • REZA BAKHSHI (P34SANT)';
-    const played = sessionStorage.getItem('p34_arasaka_boot_played');
+    const fullMessage = 'P34SANT LAB // LINK ESTABLISHED • STM32 (F1/F4/H5) • RP2040 • ZYNQ-7000 • EMBEDDED RUST';
+    const played = sessionStorage.getItem('p34_lab_boot_played');
 
     if (prefersReducedMotion || played) {
       bootTextEl.textContent = fullMessage;
@@ -45,7 +45,7 @@
       if (isSkipped) return;
       isSkipped = true;
       bootTextEl.textContent = fullMessage;
-      sessionStorage.setItem('p34_arasaka_boot_played', 'true');
+      sessionStorage.setItem('p34_lab_boot_played', 'true');
     }
 
     const interval = setInterval(() => {
