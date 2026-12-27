@@ -1212,3 +1212,163 @@ body {
     display: none !important;
   }
 }
+
+
+/* ==========================================================================
+   CERTIFICATIONS PREVIEW GRID & LIGHTBOX MODAL
+   ========================================================================== */
+.certs-section {
+  padding: 56px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.certs-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.cert-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  transition: border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+  clip-path: var(--cut-md);
+}
+
+.cert-card:hover {
+  border-color: var(--primary);
+  transform: translateY(-2px);
+  box-shadow: 0 0 18px var(--primary-faint);
+}
+
+.cert-thumb-wrap {
+  position: relative;
+  background: #141414;
+  border-bottom: 1px solid var(--border);
+  overflow: hidden;
+  cursor: pointer;
+  aspect-ratio: 1.414 / 1;
+}
+
+.cert-thumb-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.25s ease, filter 0.25s ease;
+}
+
+.cert-thumb-wrap:hover img {
+  transform: scale(1.02);
+  filter: brightness(1.04);
+}
+
+.cert-zoom-pill {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  padding: 4px 9px;
+  background: rgba(10, 10, 10, 0.88);
+  border: 1px solid var(--primary);
+  color: var(--primary);
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+}
+
+.cert-meta {
+  padding: 18px 20px 20px;
+}
+
+.cert-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.72rem;
+  margin-bottom: 8px;
+}
+
+.cert-grade {
+  color: var(--primary);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.cert-id {
+  color: var(--text-muted);
+}
+
+.cert-title {
+  font-size: 1.15rem;
+  color: var(--white);
+  margin-bottom: 6px;
+}
+
+.cert-desc {
+  font-size: 0.88rem;
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+
+.cert-modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(5, 5, 5, 0.92);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  z-index: 1200;
+}
+
+.cert-modal.is-open {
+  display: flex;
+}
+
+.cert-modal-inner {
+  max-width: 1040px;
+  width: 100%;
+  background: var(--surface);
+  border: 1px solid var(--primary);
+  box-shadow: 0 0 32px rgba(255, 106, 0, 0.22);
+}
+
+.cert-modal-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 16px;
+  border-bottom: 1px solid var(--border);
+  font-size: 0.76rem;
+  color: var(--text);
+}
+
+.cert-modal-close {
+  background: transparent;
+  border: 1px solid var(--primary-dim);
+  color: var(--primary);
+  padding: 4px 10px;
+  cursor: pointer;
+  font-size: 0.72rem;
+}
+
+.cert-modal-close:hover {
+  background: var(--primary);
+  color: #000000;
+}
+
+.cert-modal-inner img {
+  display: block;
+  width: 100%;
+  max-height: 82vh;
+  object-fit: contain;
+  background: #ffffff;
+}
+
+@media (max-width: 820px) {
+  .certs-grid {
+    grid-template-columns: 1fr;
+  }
+}

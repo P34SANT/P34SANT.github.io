@@ -29,7 +29,7 @@
     const bootBanner = document.getElementById('boot-banner');
     if (!bootTextEl) return;
 
-    const fullMessage = 'P34SANT LAB // LINK ESTABLISHED • STM32 (F1/F4/H5) • RP2040 • ZYNQ-7000 • EMBEDDED RUST';
+    const fullMessage = 'P34SANT LAB // LINK ESTABLISHED • STM32 (F1/F4/H5) • RP2040 • FREERTOS • ALTIUM PCB';
     const played = sessionStorage.getItem('p34_lab_boot_played');
 
     if (prefersReducedMotion || played) {
@@ -188,6 +188,48 @@
     });
   }
 
+  // Certificate Preview Lightbox Modal
+  function initCertModal() {
+    const modal = document.getElementById('cert-modal');
+    const modalImg = document.getElementById('cert-modal-img');
+    const modalTitle = document.getElementById('cert-modal-title');
+    const closeBtn = document.getElementById('cert-modal-close');
+    const thumbs = document.querySelectorAll('.cert-thumb-wrap');
+    if (!modal || !modalImg || !thumbs.length) return;
+
+    function openModal(src, title) {
+      modalImg.src = src;
+      if (modalTitle) modalTitle.textContent = title || 'CERTIFICATE PREVIEW';
+      modal.classList.add('is-open');
+      modal.setAttribute('aria-hidden', 'false');
+    }
+
+    function closeModal() {
+      modal.classList.remove('is-open');
+      modal.setAttribute('aria-hidden', 'true');
+      modalImg.src = '';
+    }
+
+    thumbs.forEach(el => {
+      const trigger = () => openModal(el.dataset.certSrc, el.dataset.certTitle);
+      el.addEventListener('click', trigger);
+      el.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          trigger();
+        }
+      });
+    });
+
+    if (closeBtn) closeBtn.addEventListener('click', closeModal);
+    modal.addEventListener('click', (e) => {
+      if (e.target === modal) closeModal();
+    });
+    window.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && modal.classList.contains('is-open')) closeModal();
+    });
+  }
+
   document.addEventListener('DOMContentLoaded', () => {
     initClock();
     initBootSequence();
@@ -195,5 +237,6 @@
     initOscilloscope();
     initScrollReveal();
     initGlitchAttr();
+    initCertModal();
   });
 })();
